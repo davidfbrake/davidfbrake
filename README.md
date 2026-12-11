@@ -14,11 +14,33 @@ Here are some ideas to get you started:
 -->
 # David F. Brake
 
-**Human-Centered AI Evaluation, Accessibility and Responsible AI**
+## Human-Centered AI Evaluation | Accessibility | Responsible AI
 
-*Advancing AI accuracy, accessibility and accountability through human judgment, critical thinking and lived experience.*
+Advancing AI accuracy, accessibility and accountability through human judgment, critical thinking and lived experience.
 
-**Explore my work:** [AI Response Quality Evaluation — case studies and scoring rubric](https://github.com/davidfbrake/ai-response-quality-evaluation)
+My work explores the intersection of adult literacy, digital literacy, artificial intelligence literacy and disability-informed AI evaluation. I am particularly interested in human oversight, factual verification, corrective AI interaction, accessibility and the preservation of human agency.
+
+My professional background encompasses human services, information technology, library research and disability advocacy.
+
+### Professional Resources
+
+- [Professional Mission Statement — Version 1.2](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/mission/README.md)
+- [Foundational Thesis](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/mission/README.md#foundational-thesis)
+- [Integrated Literacy, AI Evaluation and Human Agency Framework](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/mission/framework.md)
+- [AI Response Quality Evaluation Portfolio](https://github.com/davidfbrake/ai-response-quality-evaluation)
+
+### Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/brakede/)
+- [Substack — Human Judgment in the AI Workflow](https://geekde.substack.com/)
+- [AI Evaluation Portfolio](https://github.com/davidfbrake/ai-response-quality-evaluation)
+
+*Based in Wilmington, Delaware | Interested in remote AI evaluation, quality assurance, and responsible AI opportunities.*
+
+<details>
+<summary>Professional background, mission and credentials</summary>
+
+## Professional Background
 
 I'm a human services professional, disability advocate, and technology evaluator transitioning into AI quality assurance and responsible AI.
 
@@ -70,12 +92,10 @@ I am a member of the Tech Council of Delaware and actively follow discussions su
 
 **I believe technology should be evaluated not only by what it can do, but by how well it serves the people who depend on it.**
 
-This GitHub profile documents independent projects demonstrating AI evaluation methods, structured quality reviews, accessibility analysis, and evidence-based recommendations. Two completed case studies are available in my AI Response Quality Evaluation repository.
+This GitHub profile documents independent projects demonstrating AI evaluation methods, structured quality reviews, accessibility analysis, and evidence-based recommendations. Two completed case studies are available in my [AI Response Quality Evaluation repository](https://github.com/davidfbrake/ai-response-quality-evaluation#completed-evaluations).
 
 My goal is to make my evaluation process transparent, reproducible, and useful to organizations developing trustworthy AI systems.
 
-## Connect With Me
+[Explore the evaluation rubric](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/evaluation-rubric.md)
 
-[David F. Brake on LinkedIn](https://www.linkedin.com/in/brakede/) · [Read my writing on Substack](https://geekde.substack.com/)
-
-*Based in Wilmington, Delaware | Interested in remote AI evaluation, quality assurance, and responsible AI opportunities.*
+</details>
