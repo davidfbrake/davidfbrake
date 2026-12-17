@@ -12,6 +12,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+![David F. Brake — Human-Centered AI Evaluation and Quality Assurance](https://raw.githubusercontent.com/davidfbrake/ai-response-quality-evaluation/main/docs/branding/portfolio-masthead.svg)
+
 # David F. Brake
 
 ## Human-Centered AI Evaluation | Accessibility | Responsible AI
