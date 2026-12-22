@@ -24,6 +24,14 @@ My work explores the intersection of adult literacy, digital literacy, artificia
 
 My professional background encompasses human services, information technology, library research and disability advocacy.
 
+### Professional Guiding Principle
+
+> **Accountability is not the antithesis of innovation. Apathy is.**
+>
+> — David F. Brake
+
+[Read the professional philosophy behind this principle.](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/PROFESSIONAL_PHILOSOPHY.md#professional-guiding-principle-accountability-and-innovation)
+
 ### Professional Resources
 
 - [Professional Mission Statement — Version 1.2](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/mission/README.md)
