@@ -39,6 +39,10 @@ My professional background encompasses human services, information technology, l
 - [Integrated Literacy, AI Evaluation and Human Agency Framework](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/mission/framework.md)
 - [AI Response Quality Evaluation Portfolio](https://github.com/davidfbrake/ai-response-quality-evaluation)
 
+### Latest Published Writing
+
+- [Beyond the Search Bar](https://geekde.substack.com/p/beyond-the-search-bar) — December 24, 2026. An exploration of responsible human–AI collaboration and independent intellectual judgment. [Portfolio summary](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/writing/beyond-the-search-bar.md) · Audio edition (14:27).
+
 ### Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/brakede/)
