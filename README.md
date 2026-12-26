@@ -43,6 +43,28 @@ My professional background encompasses human services, information technology, l
 
 - [Beyond the Search Bar](https://geekde.substack.com/p/beyond-the-search-bar) — December 24, 2026. An exploration of responsible human–AI collaboration and independent intellectual judgment. [Portfolio summary](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/writing/beyond-the-search-bar.md) · Audio edition (14:27).
 
+### Public Repository Directory
+
+**Original repositories and professional projects**
+
+- [ai-response-quality-evaluation](https://github.com/davidfbrake/ai-response-quality-evaluation) — AI evaluation portfolio, accessibility-focused case studies, and CAFÉ research.
+- [open-research-library-public](https://github.com/davidfbrake/open-research-library-public) — Research sources, related reading, verification notes, and rights-reviewed reports.
+- [substack-editorial-branch-](https://github.com/davidfbrake/substack-editorial-branch-) — Public editorial repository.
+- [davidfbrake](https://github.com/davidfbrake/davidfbrake) — GitHub profile README.
+- [hello-world](https://github.com/davidfbrake/hello-world) — First repository project.
+
+**Forked open-source repositories**
+
+- [freeCodeCamp](https://github.com/davidfbrake/freeCodeCamp) — Coding curriculum and open-source learning resources.
+- [Best-websites-a-programmer-should-visit](https://github.com/davidfbrake/Best-websites-a-programmer-should-visit) — Programming resource directory.
+- [congress-legislators](https://github.com/davidfbrake/congress-legislators) — U.S. congressional and government data.
+- [cpython](https://github.com/davidfbrake/cpython) — Python interpreter and language implementation.
+- [esri.github.io](https://github.com/davidfbrake/esri.github.io) — Esri's GitHub resource site.
+- [BrowserQuest](https://github.com/davidfbrake/BrowserQuest) — HTML5/JavaScript multiplayer game experiment.
+- [adarkroom](https://github.com/davidfbrake/adarkroom) — Minimalist text adventure.
+
+Forks are copies of upstream projects, not claims of original authorship. [Browse all public repositories](https://github.com/davidfbrake?tab=repositories&type=public).
+
 ### Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/brakede/)
