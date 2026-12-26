@@ -38,6 +38,8 @@ My professional background encompasses human services, information technology, l
 - [Foundational Thesis](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/mission/README.md#foundational-thesis)
 - [Integrated Literacy, AI Evaluation and Human Agency Framework](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/mission/framework.md)
 - [AI Response Quality Evaluation Portfolio](https://github.com/davidfbrake/ai-response-quality-evaluation)
+- [CAFÉ and CAFÉ BREW — Human-Centered AI Evaluation Research](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/research/cafe.md) — proposed evaluation framework and methodology, currently pre-validation.
+- [Research Principles and Public Commitment](https://github.com/davidfbrake/open-research-library-public/blob/main/governance/RESEARCH_PRINCIPLES.md) — intellectual independence, evidence verification, transparent uncertainty and correction.
 
 ### Latest Published Writing
 
