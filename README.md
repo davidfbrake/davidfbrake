@@ -40,6 +40,20 @@ My portfolio distinguishes completed evaluations from proposed research and docu
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/brakede/) · [ORCID researcher profile](https://orcid.org/0009-0008-1832-4413)
 
+### About My Professional Journey
+
+Growing up with cerebral palsy, I have always been attuned to the experiences of people who are marginalized or excluded. The first act of my career reflected that awareness through my work in human services.
+
+I learned to read early in life, in part to compensate for things that did not come as easily to me. I have long championed the development of literacy skills, even before having the opportunity to work alongside some incredible library professionals within the Delaware library system.
+
+While formal disability advocacy has become a more recent passion of mine, its underlying principles have been part of my entire existence.
+
+The convergence of these three areas has led me toward AI quality evaluation, responsible AI use, and equitable access to technology and accessibility resources.
+
+Although AI has become my professional passion in relatively short order, I have come to realize that it is something I have been preparing to tackle my entire life.
+
+[View my professional website](https://davidfbrake.github.io/#about)
+
 ### Professional Guiding Principle
 
 > **Accountability is not the antithesis of innovation. Apathy is.**
