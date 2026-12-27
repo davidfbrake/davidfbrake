@@ -24,6 +24,22 @@ My work explores the intersection of adult literacy, digital literacy, artificia
 
 My professional background encompasses human services, information technology, library research and disability advocacy.
 
+### For Hiring Teams
+
+I am pursuing remote opportunities in AI evaluation, quality assurance, accessibility, and responsible AI.
+
+**Recommended starting points:**
+
+- [Professional overview](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/README.md)
+- [Case Study 001 — AI response quality and low-vision accessibility](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/test-cases/TC-001-bank-phishing-low-vision.md)
+- [Case Study 002 — AI-assisted hiring and disability accessibility](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/test-cases/TC-002-ai-hiring-accessibility.md)
+- [Evaluation rubric and scoring methodology](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/evaluation-rubric.md)
+- [CAFÉ — Proposed human-centered evaluation framework](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/research/cafe.md)
+
+My portfolio distinguishes completed evaluations from proposed research and documents methodological limitations, human judgment, and AI assistance.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/brakede/) · [ORCID researcher profile](https://orcid.org/0009-0008-1832-4413)
+
 ### Professional Guiding Principle
 
 > **Accountability is not the antithesis of innovation. Apathy is.**
