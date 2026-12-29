@@ -18,6 +18,8 @@ Here are some ideas to get you started:
 
 ## Human-Centered AI Evaluation | Accessibility | Responsible AI
 
+**[DavidBrake.me — Professional website](https://davidbrake.me/) · [Download résumé (PDF)](https://davidbrake.me/assets/David_F_Brake_AI_Quality_Resume.pdf)**
+
 Advancing AI accuracy, accessibility and accountability through human judgment, critical thinking and lived experience.
 
 My work explores the intersection of adult literacy, digital literacy, artificial intelligence literacy and disability-informed AI evaluation. I am particularly interested in human oversight, factual verification, corrective AI interaction, accessibility and the preservation of human agency.
@@ -28,14 +30,17 @@ My professional background encompasses human services, information technology, l
 
 I am pursuing remote opportunities in AI evaluation, quality assurance, accessibility, and responsible AI.
 
-**Recommended starting points:**
+**Selected work and evidence:**
 
-- [Professional overview](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/README.md)
-- [Interview preparation & portfolio discussion guide (PDF)](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/David_F_Brake_Interview_Preparation_Guide_v1.0.pdf) · [Text version](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/interview-preparation.md)
 - [Case Study 001 — AI response quality and low-vision accessibility](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/test-cases/TC-001-bank-phishing-low-vision.md)
 - [Case Study 002 — AI-assisted hiring and disability accessibility](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/test-cases/TC-002-ai-hiring-accessibility.md)
+- [AI-assisted development and accessibility case study](https://davidbrake.me/development.html) — human-directed defect identification, AI-assisted implementation and documented regression checks.
 - [Evaluation rubric and scoring methodology](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/evaluation-rubric.md)
-- [CAFÉ — Proposed human-centered evaluation framework](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/research/cafe.md)
+- [CAFÉ — Proposed human-centered evaluation framework](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/research/cafe.md) — pre-validation.
+
+[Independent reviewer recruitment plan](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/research/reviewer-recruitment-plan.md) — independent scoring is pending.
+
+Additional resources: [Professional overview](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/README.md) · [Interview preparation and portfolio discussion guide (PDF)](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/David_F_Brake_Interview_Preparation_Guide_v1.0.pdf) · [Guide text version](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/professional/interview-preparation.md)
 
 My portfolio distinguishes completed evaluations from proposed research and documents methodological limitations, human judgment, and AI assistance.
 
@@ -53,7 +58,7 @@ The convergence of these three areas has led me toward AI quality evaluation, re
 
 Although AI has become my professional passion in relatively short order, I have come to realize that it is something I have been preparing to tackle my entire life.
 
-[View my professional website](https://davidfbrake.github.io/#about)
+[View my professional website](https://davidbrake.me/about.html)
 
 ### Professional Guiding Principle
 
@@ -82,6 +87,7 @@ Although AI has become my professional passion in relatively short order, I have
 
 - [ai-response-quality-evaluation](https://github.com/davidfbrake/ai-response-quality-evaluation) — AI evaluation portfolio, accessibility-focused case studies, and CAFÉ research.
 - [open-research-library-public](https://github.com/davidfbrake/open-research-library-public) — Research sources, related reading, verification notes, and rights-reviewed reports.
+- [davidfbrake.github.io](https://github.com/davidfbrake/davidfbrake.github.io) — Professional website source, human-directed AI-assisted development and accessibility testing.
 - [substack-editorial-branch-](https://github.com/davidfbrake/substack-editorial-branch-) — Public editorial repository.
 - [davidfbrake](https://github.com/davidfbrake/davidfbrake) — GitHub profile README.
 - [hello-world](https://github.com/davidfbrake/hello-world) — First repository project.
@@ -100,6 +106,7 @@ Forks are copies of upstream projects, not claims of original authorship. [Brows
 
 ### Connect With Me
 
+- [Professional website](https://davidbrake.me/)
 - [LinkedIn](https://www.linkedin.com/in/brakede/)
 - [Substack — Human Judgment in the AI Workflow](https://geekde.substack.com/)
 - [AI Evaluation Portfolio](https://github.com/davidfbrake/ai-response-quality-evaluation)
