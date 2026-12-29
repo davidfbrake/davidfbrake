@@ -1,17 +1,3 @@
-<!--
-**davidfbrake/davidfbrake** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 ![David F. Brake — Human-Centered AI Evaluation and Quality Assurance](https://raw.githubusercontent.com/davidfbrake/ai-response-quality-evaluation/main/docs/branding/portfolio-masthead.svg)
 
 # David F. Brake
@@ -46,6 +32,35 @@ My portfolio distinguishes completed evaluations from proposed research and docu
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/brakede/) · [ORCID researcher profile](https://orcid.org/0009-0008-1832-4413)
 
+### Public Repository Directory
+
+**Original repositories and professional projects**
+
+- [ai-response-quality-evaluation](https://github.com/davidfbrake/ai-response-quality-evaluation) — AI evaluation portfolio, accessibility-focused case studies, and CAFÉ research.
+- [open-research-library-public](https://github.com/davidfbrake/open-research-library-public) — Research sources, related reading, verification notes, and rights-reviewed reports.
+- [davidfbrake.github.io](https://github.com/davidfbrake/davidfbrake.github.io) — Professional website source, human-directed AI-assisted development and accessibility testing.
+- [substack-editorial-branch-](https://github.com/davidfbrake/substack-editorial-branch-) — Public editorial repository.
+- [davidfbrake](https://github.com/davidfbrake/davidfbrake) — GitHub profile README.
+- [hello-world](https://github.com/davidfbrake/hello-world) — First repository project.
+
+<details>
+<summary>Forked open-source repositories and learning resources</summary>
+
+
+- [freeCodeCamp](https://github.com/davidfbrake/freeCodeCamp) — Coding curriculum and open-source learning resources.
+- [Best-websites-a-programmer-should-visit](https://github.com/davidfbrake/Best-websites-a-programmer-should-visit) — Programming resource directory.
+- [congress-legislators](https://github.com/davidfbrake/congress-legislators) — U.S. congressional and government data.
+- [cpython](https://github.com/davidfbrake/cpython) — Python interpreter and language implementation.
+- [esri.github.io](https://github.com/davidfbrake/esri.github.io) — Esri's GitHub resource site.
+- [BrowserQuest](https://github.com/davidfbrake/BrowserQuest) — HTML5/JavaScript multiplayer game experiment.
+- [adarkroom](https://github.com/davidfbrake/adarkroom) — Minimalist text adventure.
+
+Forks are copies of upstream projects, not claims of original authorship.
+
+</details>
+
+[Browse all public repositories](https://github.com/davidfbrake?tab=repositories&type=public).
+
 ### About My Professional Journey
 
 Growing up with cerebral palsy, I have always been attuned to the experiences of people who are marginalized or excluded. The first act of my career reflected that awareness through my work in human services.
@@ -70,6 +85,9 @@ Although AI has become my professional passion in relatively short order, I have
 
 ### Professional Resources
 
+<details>
+<summary>Mission, frameworks and research principles</summary>
+
 - [Professional Mission Statement — Version 1.2](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/mission/README.md)
 - [Foundational Thesis](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/mission/README.md#foundational-thesis)
 - [Integrated Literacy, AI Evaluation and Human Agency Framework](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/mission/framework.md)
@@ -77,32 +95,12 @@ Although AI has become my professional passion in relatively short order, I have
 - [CAFÉ and CAFÉ BREW — Human-Centered AI Evaluation Research](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/research/cafe.md) — proposed evaluation framework and methodology, currently pre-validation.
 - [Research Principles and Public Commitment](https://github.com/davidfbrake/open-research-library-public/blob/main/governance/RESEARCH_PRINCIPLES.md) — intellectual independence, evidence verification, transparent uncertainty and correction.
 
+
+</details>
+
 ### Latest Published Writing
 
 - [Beyond the Search Bar](https://geekde.substack.com/p/beyond-the-search-bar) — December 24, 2026. An exploration of responsible human–AI collaboration and independent intellectual judgment. [Portfolio summary](https://github.com/davidfbrake/ai-response-quality-evaluation/blob/main/docs/writing/beyond-the-search-bar.md) · Audio edition (14:27).
-
-### Public Repository Directory
-
-**Original repositories and professional projects**
-
-- [ai-response-quality-evaluation](https://github.com/davidfbrake/ai-response-quality-evaluation) — AI evaluation portfolio, accessibility-focused case studies, and CAFÉ research.
-- [open-research-library-public](https://github.com/davidfbrake/open-research-library-public) — Research sources, related reading, verification notes, and rights-reviewed reports.
-- [davidfbrake.github.io](https://github.com/davidfbrake/davidfbrake.github.io) — Professional website source, human-directed AI-assisted development and accessibility testing.
-- [substack-editorial-branch-](https://github.com/davidfbrake/substack-editorial-branch-) — Public editorial repository.
-- [davidfbrake](https://github.com/davidfbrake/davidfbrake) — GitHub profile README.
-- [hello-world](https://github.com/davidfbrake/hello-world) — First repository project.
-
-**Forked open-source repositories**
-
-- [freeCodeCamp](https://github.com/davidfbrake/freeCodeCamp) — Coding curriculum and open-source learning resources.
-- [Best-websites-a-programmer-should-visit](https://github.com/davidfbrake/Best-websites-a-programmer-should-visit) — Programming resource directory.
-- [congress-legislators](https://github.com/davidfbrake/congress-legislators) — U.S. congressional and government data.
-- [cpython](https://github.com/davidfbrake/cpython) — Python interpreter and language implementation.
-- [esri.github.io](https://github.com/davidfbrake/esri.github.io) — Esri's GitHub resource site.
-- [BrowserQuest](https://github.com/davidfbrake/BrowserQuest) — HTML5/JavaScript multiplayer game experiment.
-- [adarkroom](https://github.com/davidfbrake/adarkroom) — Minimalist text adventure.
-
-Forks are copies of upstream projects, not claims of original authorship. [Browse all public repositories](https://github.com/davidfbrake?tab=repositories&type=public).
 
 ### Connect With Me
 
