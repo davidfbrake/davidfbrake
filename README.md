@@ -105,6 +105,7 @@ Although AI has become my professional passion in relatively short order, I have
 ### Connect With Me
 
 - [Professional website](https://davidbrake.me/)
+- [Digital business card](https://davidbrake.me/card/)
 - [LinkedIn](https://www.linkedin.com/in/brakede/)
 - [Substack — Human Judgment in the AI Workflow](https://geekde.substack.com/)
 - [AI Evaluation Portfolio](https://github.com/davidfbrake/ai-response-quality-evaluation)
